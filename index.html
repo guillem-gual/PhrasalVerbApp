@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Phrasal Verb Context Trainer</title>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="wrap">
+        <header>
+            <h1>Phrasal Verb Context Trainer</h1>
+            <div style="display:flex;gap:.6rem;align-items:center">
+                <div class="score" id="score" aria-live="polite">Score: 0 / 0</div>
+                <button class="btn ghost" id="restartTop" type="button">Restart</button>
+            </div>
+        </header>
+
+        <div class="bar" role="progressbar" aria-label="Progress" aria-valuemin="0" aria-valuemax="12" id="pb"><i
+                id="fill"></i></div>
+        <div class="meta"><span id="count">Question 1 of 12</span><span>Pick the meaning that fits the highlighted
+                phrasal verb.</span></div>
+
+        <main class="card" id="game">
+            <p class="prompt">Read the situation. What does the highlighted phrasal verb mean here?</p>
+            <p class="situation" id="situation"></p>
+            <ul class="opts" id="opts"></ul>
+            <div class="fb hidden" id="fb" role="status" aria-live="polite"></div>
+            <div class="actions"><button class="btn hidden" id="next" type="button">Next question</button></div>
+        </main>
+
+        <section class="card hidden end" id="end">
+            <p class="prompt">Practice complete</p>
+            <div class="big" id="final"></div>
+            <p id="msg"></p>
+            <ul id="review"></ul>
+            <button class="btn" id="restart" type="button">Restart practice</button>
+        </section>
+        <p class="hint" id="hint">Tip: press 1, 2 or 3 to answer, and Enter for the next question. Every new round
+            brings different phrasal verbs.</p>
+    </div>
+</body>
+
+<script src="script.js"></script>
+
+</html>
